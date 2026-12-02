@@ -1,0 +1,184 @@
+{
+  "version": "1.0.0",
+  "status": "baseline; runtime integration pending",
+  "libraries": {
+    "lucide": {
+      "role": "functional interface",
+      "source": "https://github.com/lucide-icons/lucide",
+      "license": "ISC; retain applicable MIT notices"
+    },
+    "simpleIcons": {
+      "role": "brand logos only",
+      "source": "https://github.com/simple-icons/simple-icons",
+      "license": "CC0-1.0; check per-brand trademark and licensing rules"
+    },
+    "fluentEmoji": {
+      "role": "optional decorative multicolor flat assets",
+      "source": "https://github.com/microsoft/fluentui-emoji",
+      "license": "MIT; retain notices"
+    }
+  },
+  "themes": {
+    "light": {
+      "surface": "#ffffff"
+    },
+    "dark": {
+      "surface": "#0f172a"
+    }
+  },
+  "tokens": {
+    "finance": {
+      "icon": "wallet",
+      "emoji": "💰",
+      "light": "#166534",
+      "dark": "#86efac"
+    },
+    "banking": {
+      "icon": "landmark",
+      "emoji": "🏦",
+      "light": "#166534",
+      "dark": "#86efac"
+    },
+    "security": {
+      "icon": "shield-check",
+      "emoji": "🛡️",
+      "light": "#b91c1c",
+      "dark": "#fca5a5"
+    },
+    "market": {
+      "icon": "store",
+      "emoji": "🏪",
+      "light": "#9a3412",
+      "dark": "#fdba74"
+    },
+    "shopping": {
+      "icon": "shopping-cart",
+      "emoji": "🛒",
+      "light": "#854d0e",
+      "dark": "#fde047"
+    },
+    "technology": {
+      "icon": "cpu",
+      "emoji": "💻",
+      "light": "#1d4ed8",
+      "dark": "#93c5fd"
+    },
+    "ai": {
+      "icon": "brain",
+      "emoji": "🤖",
+      "light": "#7e22ce",
+      "dark": "#d8b4fe"
+    },
+    "community": {
+      "icon": "users",
+      "emoji": "👥",
+      "light": "#9d174d",
+      "dark": "#f9a8d4"
+    },
+    "automation": {
+      "icon": "workflow",
+      "emoji": "⚙️",
+      "light": "#115e59",
+      "dark": "#5eead4"
+    },
+    "documentation": {
+      "icon": "book-open",
+      "emoji": "📚",
+      "light": "#4338ca",
+      "dark": "#a5b4fc"
+    },
+    "infrastructure": {
+      "icon": "server",
+      "emoji": "🖥️",
+      "light": "#334155",
+      "dark": "#cbd5e1"
+    },
+    "research": {
+      "icon": "flask-conical",
+      "emoji": "🔬",
+      "light": "#155e75",
+      "dark": "#67e8f9"
+    },
+    "maintenance": {
+      "icon": "wrench",
+      "emoji": "🔧",
+      "light": "#92400e",
+      "dark": "#fcd34d"
+    },
+    "development": {
+      "icon": "code",
+      "emoji": "⌨️",
+      "light": "#075985",
+      "dark": "#7dd3fc"
+    },
+    "projects": {
+      "icon": "folder",
+      "emoji": "📁",
+      "light": "#3730a3",
+      "dark": "#a5b4fc"
+    },
+    "governance": {
+      "icon": "landmark",
+      "emoji": "⚖️",
+      "light": "#475569",
+      "dark": "#cbd5e1"
+    },
+    "gaming": {
+      "icon": "gamepad-2",
+      "emoji": "🎮",
+      "light": "#6b21a8",
+      "dark": "#d8b4fe"
+    },
+    "release": {
+      "icon": "rocket",
+      "emoji": "🚀",
+      "light": "#166534",
+      "dark": "#86efac"
+    },
+    "success": {
+      "icon": "check-circle",
+      "emoji": "✅",
+      "light": "#166534",
+      "dark": "#86efac"
+    },
+    "warning": {
+      "icon": "triangle-alert",
+      "emoji": "⚠️",
+      "light": "#854d0e",
+      "dark": "#fde047"
+    },
+    "error": {
+      "icon": "circle-x",
+      "emoji": "❌",
+      "light": "#b91c1c",
+      "dark": "#fca5a5"
+    },
+    "pending": {
+      "icon": "clock",
+      "emoji": "⏳",
+      "light": "#475569",
+      "dark": "#cbd5e1"
+    }
+  },
+  "rules": [
+    "Use semantic keys rather than arbitrary colors or icon names.",
+    "Resolve Lucide icons through existing reusable UI adapters; use Simple Icons only for brands; Fluent Emoji only for selected decorative assets.",
+    "Pin and locally bundle only reviewed assets with notices; no remote CDN or mandatory new dependency.",
+    "Use currentColor, 24px viewBox, 16/20/24px sizes, consistent stroke width. Decorative icons aria-hidden; icon-only controls require accessible names.",
+    "Never convey state by color alone. Test contrast on actual surfaces (4.5:1 for normal text, 3:1 for meaningful non-text graphics), keyboard access and light/dark mode.",
+    "Preserve existing project identity and native gameplay HUD/controller glyphs; do not add GUI dependencies to CLI, firmware or docs-only repositories.",
+    "Never hotlink private repository assets into public pages."
+  ],
+  "roadmap": [
+    "Audit existing icons and UI surfaces.",
+    "Reuse existing renderer; map semantic keys and import only selected, pinned assets with notices.",
+    "Migrate navigation, cards and status displays incrementally; update existing ROADMAP.md and HANDOFF.md in English.",
+    "Run repository checks, visual regression, accessibility and offline tests before promotion."
+  ],
+  "handoff": {
+    "scope": "Original non-fork repositories; development only",
+    "completed": "Machine-readable semantic catalog and adoption rules",
+    "pending": "Per-project adapter, rendered integration, license review of exact assets, CI and visual validation",
+    "releaseApproval": false
+  }
+}
